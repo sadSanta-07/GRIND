@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0630-course-schedule-iii](https://github.com/sadSanta-07/GRIND/tree/master/0630-course-schedule-iii) |
 | [0658-find-k-closest-elements](https://github.com/sadSanta-07/GRIND/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/sadSanta-07/GRIND/tree/master/0692-top-k-frequent-words) |
+| [0695-max-area-of-island](https://github.com/sadSanta-07/GRIND/tree/master/0695-max-area-of-island) |
 | [0713-subarray-product-less-than-k](https://github.com/sadSanta-07/GRIND/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/sadSanta-07/GRIND/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/sadSanta-07/GRIND/tree/master/0739-daily-temperatures) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/sadSanta-07/GRIND/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sadSanta-07/GRIND/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/sadSanta-07/GRIND/tree/master/0672-bulb-switcher-ii) |
+| [0695-max-area-of-island](https://github.com/sadSanta-07/GRIND/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/sadSanta-07/GRIND/tree/master/0785-is-graph-bipartite) |
 | [0951-flip-equivalent-binary-trees](https://github.com/sadSanta-07/GRIND/tree/master/0951-flip-equivalent-binary-trees) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/sadSanta-07/GRIND/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/sadSanta-07/GRIND/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sadSanta-07/GRIND/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0463-island-perimeter](https://github.com/sadSanta-07/GRIND/tree/master/0463-island-perimeter) |
+| [0695-max-area-of-island](https://github.com/sadSanta-07/GRIND/tree/master/0695-max-area-of-island) |
 | [0980-unique-paths-iii](https://github.com/sadSanta-07/GRIND/tree/master/0980-unique-paths-iii) |
 | [0994-rotting-oranges](https://github.com/sadSanta-07/GRIND/tree/master/0994-rotting-oranges) |
 | [1260-shift-2d-grid](https://github.com/sadSanta-07/GRIND/tree/master/1260-shift-2d-grid) |
@@ -330,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/sadSanta-07/GRIND/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sadSanta-07/GRIND/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/sadSanta-07/GRIND/tree/master/0672-bulb-switcher-ii) |
+| [0695-max-area-of-island](https://github.com/sadSanta-07/GRIND/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/sadSanta-07/GRIND/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/sadSanta-07/GRIND/tree/master/0994-rotting-oranges) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/sadSanta-07/GRIND/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -345,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/sadSanta-07/GRIND/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/sadSanta-07/GRIND/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/sadSanta-07/GRIND/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/sadSanta-07/GRIND/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sadSanta-07/GRIND/tree/master/1971-find-if-path-exists-in-graph) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sadSanta-07/GRIND/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
